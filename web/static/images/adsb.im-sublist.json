@@ -1,16 +1,16 @@
 {
   "os_list": [
     {
-      "name": "ADS-B Feeder Image v3.0.15",
+      "name": "ADS-B Feeder Image v3.0.16",
       "description": "Simple to use ADS-B Feeder Image that allows you to feed most of the public ADS-B aggregators",
-      "url": "https://adsb.im/static/images/adsb-im-raspberrypi64-pi-2-3-4-5-v3.0.15.img.xz",
+      "url": "https://adsb.im/static/images/adsb-im-raspberrypi64-pi-2-3-4-5-v3.0.16.img.xz",
       "icon": "https://adsb.im/static/images/adsb.im.icon.png",
       "website": "https://adsb.im/home",
-      "release_date": "2026-10-24",
-      "extract_size": 2733638656,
-      "extract_sha256": "5d637e37e2f6004e291b3444824dcf518a78cc4e25c75c5bb8c2974433d7c830",
-      "image_download_size": 432808052,
-      "image_download_sha256": "f247b3356bb284cd0d2e6b2c30583d92ca5edf7e1f1d04686196e05192fd419d",
+      "release_date": "2026-12-04",
+      "extract_size": 2725250048,
+      "extract_sha256": "c6046d463717ef78f735e8834c68606d265c3106a818489fa40d721bdbdbd870",
+      "image_download_size": 426196080,
+      "image_download_sha256": "7b2965960cfbf19e5870cf2fee14dc1b0d39584f7791fcafde1550f518d9b07c",
       "devices": [
         "pi4-64bit",
         "pi3-64bit",
